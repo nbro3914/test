@@ -1,0 +1,4 @@
+windows command
+1.mkdir= create folder 
+2.cd = change path
+ 
